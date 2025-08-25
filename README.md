@@ -1,16 +1,30 @@
 ## Hi there 👋
 
-<!--
-**RMJ-JuarezRamiro/RMJ-JuarezRamiro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+:computer: Técnico en Seguridad Informática (En formación)  
+:pencil: Apasionado por la ciberseguridad y la protección de datos  
+:books: Explorando nuevas herramientas y técnicas de hacking ético  
+:bulb: Aprendiendo a detectar vulnerabilidades y reforzar sistemas  
 
-Here are some ideas to get you started:
+### Mis intereses
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔒 Seguridad de redes y sistemas  
+- 🐍 Programación y automatización (Python, Bash)  
+- 🧩 Pentesting y pruebas de vulnerabilidad  
+- 🌐 Seguridad web y análisis de aplicaciones  
+
+### Proyectos en los que estoy trabajando
+
+- ⚡ Mini proyectos de detección de vulnerabilidades  
+- 💻 Laboratorios de hacking ético en entornos controlados  
+- 📄 Documentación de buenas prácticas de seguridad  
+
+### Vías de contacto
+
+- 📧 Correo: rm.juarezramiro@gmail.com
+- 💬 LinkedIn: [https://www.linkedin.com/in/ramiro-matias-juarez-51b001365/](https://linkedin.com/in/tuusuario)  
+- 🐦 Twitter: [@RamiroMatiasM](https://twitter.com/tuusuario)  
+- 📱 WhatsApp: 3814696289
+
+### Objetivo
+
+Seguir creciendo en conocimientos de ciberseguridad y colaborar en proyectos que me permitan aplicar lo aprendido en entornos reales.
